@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Welcome — Reshgitr</title>
+		<meta name="description" content="Simple responsive homepage" />
+		<style>
+			:root{--bg:#f7fafc;--card:#ffffff;--accent:#2563eb;--muted:#6b7280}
+			*{box-sizing:border-box}
+			body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;background:var(--bg);color:#0f172a}
+			.container{max-width:1100px;margin:0 auto;padding:24px}
+			header{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+			.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+			.logo{width:40px;height:40px;background:linear-gradient(135deg,#60a5fa,#7c3aed);border-radius:8px;display:inline-block}
+			nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+			.hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:40px 0}
+			.hero h1{font-size:2rem;margin:0}
+			.lead{color:var(--muted);margin-top:8px}
+			.cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;margin-top:16px}
+			.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:28px}
+			.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 1px 2px rgba(15,23,42,0.06)}
+			footer{padding:28px 0;color:var(--muted);font-size:0.9rem}
+			@media(min-width:760px){.hero{grid-template-columns:1fr 360px}.hero h1{font-size:2.25rem}}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<div class="brand">
+					<span class="logo" aria-hidden="true"></span>
+					<span>Reshgitr</span>
+				</div>
+				<nav aria-label="Main navigation">
+					<a href="#features">Features</a>
+					<a href="#about">About</a>
+					<a href="#contact">Contact</a>
+				</nav>
+			</header>
+
+			<main>
+				<section class="hero">
+					<div>
+						<h1>Simple, fast, and friendly starter</h1>
+						<p class="lead">A minimal homepage template you can adapt for projects, portfolios, or small apps.</p>
+						<a class="cta" href="#features">Get started</a>
+					</div>
+					<div>
+						<div class="card">
+							<h3 style="margin-top:0">Quick setup</h3>
+							<p style="margin:0;color:var(--muted)">Copy this file and customize. No build step required.</p>
+						</div>
+					</div>
+				</section>
+
+				<section id="features" class="cards">
+					<article class="card">
+						<h4 style="margin-top:0">Responsive</h4>
+						<p style="margin:0;color:var(--muted)">Works well on phones, tablets, and desktop screens.</p>
+					</article>
+					<article class="card">
+						<h4 style="margin-top:0">Accessible</h4>
+						<p style="margin:0;color:var(--muted)">Semantic markup and clear contrast for readability.</p>
+					</article>
+					<article class="card">
+						<h4 style="margin-top:0">Customizable</h4>
+						<p style="margin:0;color:var(--muted)">Tiny CSS — easy to adapt to your brand and needs.</p>
+					</article>
+				</section>
+
+				<section id="about" style="margin-top:28px">
+					<div class="card">
+						<h3 style="margin-top:0">About this template</h3>
+						<p style="margin:0;color:var(--muted)">This is a starter homepage to help you get going quickly. Edit the text, colors, and layout as needed.</p>
+					</div>
+				</section>
+			</main>
+
+			<footer>
+				<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+					<div>© <span id="year"></span> Reshgitr</div>
+					<div style="color:var(--muted)">Built with care.</div>
+				</div>
+			</footer>
+		</div>
+		<script>
+			document.getElementById('year').textContent = new Date().getFullYear();
+		</script>
+	</body>
+</html>
+
